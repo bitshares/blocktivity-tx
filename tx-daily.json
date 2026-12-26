@@ -1,0 +1,14 @@
+{
+  "transactions": 687,
+  "period_start": "2026-12-25T20:47:11Z",
+  "period_end": "2026-12-26T20:47:11Z",
+  "updated_at": "2026-12-26T20:47:11Z",
+  "chain": "BitShares",
+  "chain_id": "mainnet",
+  "period": "24h",
+  "from_block": 117289541,
+  "to_block": 117318237,
+  "transaction_definition": "Successful user-submitted transactions; virtual/system operations (e.g. fill_order, asset_settle_cancel) excluded.",
+  "failed_transactions_included": false,
+  "system_transactions_included": false
+}
